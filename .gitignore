@@ -19,3 +19,4 @@ eslint.config.js
 tsconfig.tsbuildinfo
 **/*.local
 dist
+.DS_Store
