@@ -30,7 +30,7 @@
     "jiti": "^2.7.0",
     "tsx": "^4.23.15",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "typescript-eslint": "^8.73.0",
+    "typescript-eslint": "^8.74.0",
     "vite": "^8.3.8",
     "vitest": "^5.1.1"
   },
@@ -40,7 +40,7 @@
     "@aws-sdk/credential-provider-node": "^3.972.98",
     "@langchain/aws": "^1.5.3",
     "@langchain/classic": "^1.0.62",
-    "@langchain/core": "^1.5.0",
+    "@langchain/core": "^1.5.1",
     "@langchain/langgraph": "^1.7.5",
     "@langchain/openai": "^1.8.5",
     "@opentelemetry/api": "^1.10.0",
@@ -51,19 +51,19 @@
     "@opentelemetry/sdk-node": "^0.301.2",
     "@opentelemetry/sdk-trace": "^3.1.1",
     "@opentelemetry/semantic-conventions": "^1.45.0",
-    "langchain": "^1.6.7",
+    "langchain": "^1.6.8",
     "log4js": "^6.9.1",
     "uuid": "^14.0.3"
   },
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.23.0",
+      "version": "12.25.1",
       "onFail": "download"
     },
     "runtime": {
       "name": "node",
-      "version": "^26.13.1",
+      "version": "^26.14.0",
       "onFail": "download"
     }
   }
