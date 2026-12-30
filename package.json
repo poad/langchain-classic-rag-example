@@ -19,7 +19,7 @@
     "@eslint/js": "^10.0.1",
     "@opentelemetry/context-async-hooks": "^3.2.0",
     "@opentelemetry/core": "^3.2.0",
-    "@stylistic/eslint-plugin": "^6.1.0",
+    "@stylistic/eslint-plugin": "^6.1.1",
     "@types/node": "^26.6.12",
     "@typescript/native": "npm:typescript@^7.0.2",
     "dotenv": "^18.0.10",
